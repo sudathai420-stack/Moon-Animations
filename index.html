@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoonAnimations | Home</title>
+    <style>
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background-color: #050505; 
+            color: white; 
+            font-family: 'Segoe UI', sans-serif; 
+            overflow-x: hidden;
+        }
+
+        /* --- MENU ICON --- */
+        .menu-icon {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 28px;
+            cursor: pointer;
+            z-index: 9999;
+            background: #ff00ff;
+            color: white;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(255, 0, 255, 0.6);
+            border: 2px solid white;
+            transition: 0.3s;
+        }
+
+        /* --- SIDE MENU --- */
+        .side-menu {
+            height: 100%;
+            width: 0; 
+            position: fixed;
+            z-index: 10000;
+            top: 0;
+            right: 0;
+            background-color: rgba(10, 10, 10, 0.98);
+            overflow-x: hidden;
+            transition: 0.5s;
+            padding-top: 80px;
+            border-left: 3px solid #ff00ff;
+        }
+
+        .side-menu a {
+            padding: 20px 30px;
+            text-decoration: none;
+            font-size: 22px;
+            color: white;
+            display: block;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #222;
+        }
+
+        .close-btn { position: absolute; top: 10px; left: 20px; font-size: 45px; color: #ff00ff; cursor: pointer; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.8)), 
+                        url('Gemini_Generated_Image_mkvyrpmkvyrpmkvy.png'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        h1 {
+            font-family: 'Arial Black', sans-serif;
+            font-size: clamp(3rem, 12vw, 7.5rem);
+            background: linear-gradient(90deg, #ff00ff, #00d4ff, #ff00ff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: flow 3s infinite linear;
+        }
+
+        .enter-btn {
+            margin-top: 30px;
+            padding: 18px 50px;
+            background: linear-gradient(90deg, #ff00ff, #00d4ff, #ff00ff);
+            background-size: 200% auto;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 900;
+            text-transform: uppercase;
+            animation: flow 3s infinite linear;
+            transition: 0.3s;
+        }
+
+        @keyframes flow {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+
+        /* --- PREVIEW GALLERY SECTION --- */
+        .preview-section {
+            padding: 100px 5%;
+            background: #000;
+            text-align: center;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 900px; /* Kept smaller for just 2 items */
+            margin: 50px auto;
+        }
+
+        .preview-card {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.4s;
+        }
+
+        .preview-card:hover {
+            border-color: #00d4ff;
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+        }
+
+        .img-box {
+            height: 250px;
+            background-color: #222;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .preview-info { padding: 25px; }
+
+        .view-all-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #ff00ff;
+            text-decoration: none;
+            font-weight: bold;
+            letter-spacing: 2px;
+            border-bottom: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .view-all-link:hover { border-bottom: 2px solid #ff00ff; }
+
+    </style>
+</head>
+<body>
+
+    <div class="menu-icon" onclick="openNav()">&#9776;</div>
+
+    <div id="mySideMenu" class="side-menu">
+        <span class="close-btn" onclick="closeNav()">&times;</span>
+        <a href="index.html">🏠 Home</a>
+        <a href="gallery.html">🎞️ Gallery / Store</a>
+        <a href="#">👤 About Creator</a>
+        <a href="#">🛠️ Support</a>
+    </div>
+
+    <div class="hero">
+        <h1>MOON<br>ANIMATIONS</h1>
+        <p style="letter-spacing: 10px; margin-top: 15px; font-weight: bold;">LIMITLESS VISUALS</p>
+        <a href="gallery.html" class="enter-btn">Enter Store</a>
+        <p style="margin-top: 50px; font-size: 0.8rem; color: #555;">SCROLL TO EXPLORE ↓</p>
+    </div>
+
+    <div class="preview-section">
+        <h2 style="color: #00d4ff; letter-spacing: 4px; text-transform: uppercase;">Featured Previews</h2>
+        
+        <div class="preview-grid">
+            <div class="preview-card">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=500');"></div>
+                <div class="preview-info">
+                    <h3>Neon Dreams</h3>
+                    <p style="color: #666; font-size: 0.9rem; margin-top: 5px;">Premium Loop Animation</p>
+                </div>
+            </div>
+
+            <div class="preview-card">
+                <div class="img-box" style="background-image: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=500');"></div>
+                <div class="preview-info">
+                    <h3>Deep Space</h3>
+                    <p style="color: #666; font-size: 0.9rem; margin-top: 5px;">4K Atmospheric Visual</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="gallery.html" class="view-all-link">VIEW FULL GALLERY →</a>
+    </div>
+
+    <footer style="text-align: center; padding: 40px; color: #333; border-top: 1px solid #111;">
+        &copy; 2025 MoonAnimations.
+    </footer>
+
+    <script>
+        function openNav() { document.getElementById("mySideMenu").style.width = "300px"; }
+        function closeNav() { document.getElementById("mySideMenu").style.width = "0"; }
+    </script>
+
+</body>
+</html>

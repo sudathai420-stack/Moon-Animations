@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | MoonAnimations</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #050505; color: white; font-family: 'Segoe UI', sans-serif; padding: 50px 5%; }
+
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px; }
+        .back-home { color: #ff00ff; text-decoration: none; font-weight: bold; text-transform: uppercase; }
+
+        h2 { color: #00d4ff; letter-spacing: 3px; font-size: 2.5rem; text-transform: uppercase; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        
+        .card { background: #111; border: 1px solid #333; border-radius: 15px; overflow: hidden; transition: 0.3s; }
+        .card:hover { border-color: #ff00ff; transform: translateY(-5px); }
+
+        .preview { height: 220px; background: #222; background-size: cover; background-position: center; }
+
+        .info { padding: 25px; text-align: center; }
+        .price { color: #ff00ff; font-size: 1.5rem; font-weight: bold; margin: 10px 0; display: block; }
+
+        .cart-btn {
+            width: 100%;
+            padding: 12px;
+            background: #00d4ff;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .cart-btn:hover { background: #ff00ff; color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2>Visual Gallery</h2>
+        <a href="index.html" class="back-home">← Back to Home</a>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <div class="preview" style="background-image: url('https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=500');"></div>
+            <div class="info">
+                <h3>Vortex Animation</h3>
+                <span class="price">$29.00</span>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="preview" style="background-image: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=500');"></div>
+            <div class="info">
+                <h3>Cosmic Still</h3>
+                <span class="price">$15.00</span>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="preview" style="background-image: url('https://images.unsplash.com/photo-1506318137071-a8e063b4bc04?w=500');"></div>
+            <div class="info">
+                <h3>Nebula Pack</h3>
+                <span class="price">$45.00</span>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
